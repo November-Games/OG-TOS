@@ -1,0 +1,17 @@
+tos:
+  - changed-files:
+      - any-glob-to-any-file: "ToS.md"
+
+code-of-conduct:
+  - changed-files:
+      - any-glob-to-any-file: "CodeOfConduct.md"
+
+readme:
+  - changed-files:
+      - any-glob-to-any-file: "README.md"
+
+repo-maintenance:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+          - "scripts/**"
